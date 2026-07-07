@@ -1,0 +1,101 @@
+{
+  "model_type": "logistic_regression_from_scratch",
+  "threshold": 0.5,
+  "preprocessor": {
+    "numeric_stats": {
+      "tenure": {
+        "mean": 35.3185,
+        "std": 21.030146403437136
+      },
+      "monthly_charges": {
+        "mean": 59.007705,
+        "std": 22.682378497039835
+      },
+      "total_charges": {
+        "mean": 2088.4282749999998,
+        "std": 1554.3433846795483
+      },
+      "senior_citizen": {
+        "mean": 0.151,
+        "std": 0.3580488793447062
+      }
+    },
+    "categories": {
+      "contract": [
+        "Month-to-month",
+        "One year",
+        "Two year"
+      ],
+      "internet_service": [
+        "DSL",
+        "Fiber optic",
+        "No"
+      ],
+      "payment_method": [
+        "Bank transfer",
+        "Credit card",
+        "Electronic check",
+        "Mailed check"
+      ],
+      "online_security": [
+        "No",
+        "Yes"
+      ],
+      "tech_support": [
+        "No",
+        "Yes"
+      ],
+      "paperless_billing": [
+        "No",
+        "Yes"
+      ]
+    },
+    "feature_names": [
+      "tenure",
+      "monthly_charges",
+      "total_charges",
+      "senior_citizen",
+      "contract=Month-to-month",
+      "contract=One year",
+      "contract=Two year",
+      "internet_service=DSL",
+      "internet_service=Fiber optic",
+      "internet_service=No",
+      "payment_method=Bank transfer",
+      "payment_method=Credit card",
+      "payment_method=Electronic check",
+      "payment_method=Mailed check",
+      "online_security=No",
+      "online_security=Yes",
+      "tech_support=No",
+      "tech_support=Yes",
+      "paperless_billing=No",
+      "paperless_billing=Yes"
+    ]
+  },
+  "model": {
+    "weights": [
+      -0.4169333160358783,
+      0.2133035931157366,
+      -0.04399591593070395,
+      0.19364686827975305,
+      1.0430548165612856,
+      -0.7169024310022264,
+      -0.6641642014931476,
+      -0.23919318086472632,
+      0.08757162376241871,
+      -0.18639025883177865,
+      -0.3499903071924387,
+      -0.23650772746401247,
+      0.5168172289160724,
+      -0.26833101019370886,
+      0.20707932197792564,
+      -0.5450911379120125,
+      0.33060292381264905,
+      -0.6686147397467359,
+      -0.42141851073242936,
+      0.08340669479834248
+    ],
+    "bias": -0.35776375670947613
+  }
+}
